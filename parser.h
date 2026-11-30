@@ -55,14 +55,23 @@ public:
 
 class MinusBinaryOp : public BinaryOp {
 public:
+<<<<<<< HEAD
   int compute(int left, int right) {
     return left - right;
   }
+=======
+>>>>>>> 9871851f7ea7c2ac23ef6624e3bc7aa156b36313
 };
 
 class PlusBinaryOp : public BinaryOp {
 public:
+<<<<<<< HEAD
 
+=======
+    int compute(int left, int right){
+      return left+right;
+    }
+>>>>>>> 9871851f7ea7c2ac23ef6624e3bc7aa156b36313
 };
 
 
