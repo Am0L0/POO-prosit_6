@@ -27,7 +27,12 @@ public:
   virtual int compute(int right) = 0;
 
   void interpret() override {
-    /* TO BE COMPLETED */
+    if (operands.empty())
+      throw runtime_error("Syntax error.");
+
+    int right = operands.top();
+    operands.pop();
+    operands.push(compute(right));
   }
 };
 
