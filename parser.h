@@ -133,10 +133,11 @@ public:
         throw new runtime_error("Unhandled binary operator.");
       }
       break;
-    default:;
+      default:
+        throw new runtime_error("Unhandled operatorType.");
     }
 
-    /* TO BE COMPLETED */
+    return expr;
 
   }
 };
