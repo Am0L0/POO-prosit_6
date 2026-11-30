@@ -229,7 +229,8 @@ public:
         curr->isType(TokenType::PLUSOPERATOR)) {
       Expression *expr;
 
-      /* TO BE COMPLETED */
+      expr = OperatorFactory::build(curr->getType(),OperatorType::UNARY);
+      operators.push(expr);
 
       return true;
     }
