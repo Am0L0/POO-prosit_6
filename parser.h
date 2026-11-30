@@ -56,8 +56,14 @@ public:
   virtual int compute(int left, int right) = 0;
 
   void interpret() override {
-        /* TO BE COMPLETED */
+    if (operands.size() < 2)
+      throw runtime_error("Syntax error.");
 
+    int right = operands.top();
+    operands.pop();
+    int left = operands.top();
+    operands.pop();
+    operands.push(compute(left, right));
   }
 };
 
