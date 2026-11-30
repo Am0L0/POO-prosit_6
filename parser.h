@@ -213,7 +213,8 @@ public:
         curr->isType(TokenType::SLASHOPERATOR)) {
       Expression *expr;
 
-      /* TO BE COMPLETED */
+      expr = OperatorFactory::build(curr->getType(), OperatorType::BINARY);
+      operators.push(expr);
 
       return true;
     }
@@ -250,8 +251,9 @@ public:
   }
   void consumeBaseExpression() {
     if (!consumeLitteral()) {
-      /* TO BE COMPLETED */
-
+      consumeLeftParenthesis();
+      consumeExpression();
+      consumeRightParenthesis();
       solve();
     }
   }
