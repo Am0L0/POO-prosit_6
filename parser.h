@@ -55,22 +55,25 @@ public:
 
 class MinusBinaryOp : public BinaryOp {
 public:
-    /* TO BE COMPLETED */
+  int compute(int left, int right) {
+    return left - right;
+  }
 };
 
 class PlusBinaryOp : public BinaryOp {
 public:
-    /* TO BE COMPLETED */
+
 };
+
 
 class StarBinaryOp : public BinaryOp {
 public:
-    /* TO BE COMPLETED */
+
 };
 
 class DivBinaryOp : public BinaryOp {
 public:
-    /* TO BE COMPLETED */
+
 };
 
 
