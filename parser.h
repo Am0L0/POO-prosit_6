@@ -58,46 +58,30 @@ public:
 
 class MinusBinaryOp : public BinaryOp {
 public:
-<<<<<<< HEAD
-  int compute(int left, int right) {
-    return left - right;
-  }
-=======
->>>>>>> 9871851f7ea7c2ac23ef6624e3bc7aa156b36313
+    int compute(int left, int right){
+      return left - right;
+    }
 };
 
 class PlusBinaryOp : public BinaryOp {
 public:
-<<<<<<< HEAD
-
-=======
     int compute(int left, int right){
-      return left+right;
+      return left + right;
     }
->>>>>>> 9871851f7ea7c2ac23ef6624e3bc7aa156b36313
 };
-
 
 class StarBinaryOp : public BinaryOp {
 public:
-<<<<<<< HEAD
-
-=======
     int compute(int left, int right){
       return left * right;
     }
->>>>>>> a49b6dd (unaire + multBina + DivBina)
 };
 
 class DivBinaryOp : public BinaryOp {
 public:
-<<<<<<< HEAD
-
-=======
-    int compute(int left, int rignt){
+    int compute(int left, int right){
       return left / right;
     }
->>>>>>> a49b6dd (unaire + multBina + DivBina)
 };
 
 
