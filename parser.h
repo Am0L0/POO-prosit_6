@@ -242,7 +242,7 @@ public:
     Token *curr = next();
 
     if (curr->isType(TokenType::INTEGER)) {
-      /* TO BE COMPLETED */
+      operands.push(stoi(curr->getValue()));
 
       return true;
     }
