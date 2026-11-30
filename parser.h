@@ -33,13 +33,16 @@ public:
 
 class MinusUnaryOp : public UnaryOp {
 public:
-      /* TO BE COMPLETED */
-
+  int compute(int right){
+    return -right;
+  }
 };
 
 class PlusUnaryOp : public UnaryOp {
 public:
-      /* TO BE COMPLETED */
+  int compute(int right){
+    return right;
+  }
 
 };
 
@@ -77,12 +80,24 @@ public:
 
 class StarBinaryOp : public BinaryOp {
 public:
+<<<<<<< HEAD
 
+=======
+    int compute(int left, int right){
+      return left * right;
+    }
+>>>>>>> a49b6dd (unaire + multBina + DivBina)
 };
 
 class DivBinaryOp : public BinaryOp {
 public:
+<<<<<<< HEAD
 
+=======
+    int compute(int left, int rignt){
+      return left / right;
+    }
+>>>>>>> a49b6dd (unaire + multBina + DivBina)
 };
 
 
