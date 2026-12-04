@@ -47,9 +47,7 @@ int main() {
   test("(((-4) * 6) + 1)", -23);
   test("(((2+3)-10)*2)", -10);
   test("", 0); //syntax error
-  test("( + )", 0); //syntax error
-  
-
+  test("( + )", 0); //syntax error 
 
   return 0;
 }
